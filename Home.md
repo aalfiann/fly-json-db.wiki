@@ -28,9 +28,24 @@ var nosql = new DB();
 
 
 ### API
-- [loadArray(array,callback)](#) - Load an array into odm.
-- [loadFile(filePath,callback)](#) - Load json from file into odm.
-- [joinArray(array,name,callback)](#) - Load an array data for join into odm.
-- [joinFile(filePath,name,callback)](#) - Load json from file for join into odm.
-- [save(filePath,callback)](#) - Save odm result into file.
-- [drop(filePath,callback)](#) - Drop or delete file json.
+- [loadArray(array, callback)](#) - Load an array into odm.
+- [loadFile(filePath, callback)](#) - Load json from file into odm.
+- [joinArray(array, name, callback)](#) - Load an array data for join into odm.
+- [joinFile(filePath, name, callback)](#) - Load json from file for join into odm.
+- [save(filePath, callback)](#) - Save odm result into file.
+- [drop(filePath, callback)](#) - Drop or delete file json.
+
+#### loadArray(array, callback)
+Load an array into odm.  
+- **array** - this is the json array.
+- **callback(error, data)** - If you are not using callback, then will return promise. [`optional`]
+
+Example
+```javascript
+nosql.loadArray(data1).then(data => {
+  console.log(nosql.odm.exec());
+}, error => {
+  console.log(error);
+});
+```
+
