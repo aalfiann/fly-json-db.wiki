@@ -3,6 +3,7 @@ Welcome to the `fly-json-db` wiki!
 Sorry, We still in progress to update this Wiki.
 
 - [Getting Started](#getting-started)
+- [API](#api)
 
 ### Getting Started
 For the first time, you have no any data, so we going to insert a data first.
@@ -24,3 +25,12 @@ var nosql = new DB();
     });
   });
 ```
+
+
+### API
+- [loadArray(array,callback)](#) - Load an array into odm.
+- [loadFile(filePath,callback)](#) - Load json from file into odm.
+- [joinArray(array,name,callback)](#) - Load an array data for join into odm.
+- [joinFile(filePath,name,callback)](#) - Load json from file for join into odm.
+- [save(filePath,callback)](#) - Save odm result into file.
+- [drop(filePath,callback)](#) - Drop or delete file json.
