@@ -5,6 +5,7 @@ Sorry, We still in progress to update this Wiki.
 - [Getting Started](#getting-started)
 
 ### Getting Started
+For the first time, you have no any data, so we going to insert a data first.
 ```javascript
 const DB = require('fly-json-db');
 
