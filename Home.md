@@ -38,7 +38,8 @@ var nosql = new DB();
 
 #### ODM
 This is an Object Document Mapper for json.  
-We use [fly-json-odm](https://github.com/aalfiann/fly-json-odm) for `CRUD`, `Query`, `Join` and `Transform` support. Please see their documentation on [Wiki](https://github.com/aalfiann/fly-json-odm/wiki).  
+We use [fly-json-odm](https://github.com/aalfiann/fly-json-odm) for `CRUD`, `Query`, `Join` and `Transform` support.  
+Please see the documentation on their [Wiki](https://github.com/aalfiann/fly-json-odm/wiki).  
 
 Example:
 ```javascript
