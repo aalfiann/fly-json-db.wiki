@@ -38,7 +38,16 @@ var nosql = new DB();
 
 #### ODM
 This is an Object Document Mapper for json.  
+We use [fly-json-odm](https://github.com/aalfiann/fly-json-odm) for `CRUD`, `Query`, `Join` and `Transform` support. Please see their documentation on [Wiki](https://github.com/aalfiann/fly-json-odm/wiki).  
 
+Example:
+```javascript
+nosql.loadArray(data1).then(data => {
+  // start query
+  var result = nosql.odm.select(['user_id','name','age']).where('age','>',10).exec();
+  console.log(result);
+});
+```
 
 #### loadArray(array, callback)
 Load an array into odm.  
