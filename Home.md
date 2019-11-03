@@ -28,7 +28,7 @@ var nosql = new DB();
 
 
 ### API
-- [ODM](#odm) - This is an Object Document Mapper for json.
+- [odm](#odm) - This is an Object Document Mapper for json.
 - [loadArray(array, callback)](#loadarrayarray-callback) - Load an array into odm.
 - [loadFile(filePath, callback)](#) - Load json from file into odm.
 - [joinArray(array, name, callback)](#) - Load an array data for join into odm.
@@ -36,7 +36,7 @@ var nosql = new DB();
 - [save(filePath, callback)](#) - Save odm result into file.
 - [drop(filePath, callback)](#) - Drop or delete file json.
 
-#### ODM
+#### odm
 This is an Object Document Mapper for json.  
 We use [fly-json-odm](https://github.com/aalfiann/fly-json-odm) for `CRUD`, `Query`, `Join` and `Transform` support.  
 Please see the documentation on their [Wiki](https://github.com/aalfiann/fly-json-odm/wiki).  
