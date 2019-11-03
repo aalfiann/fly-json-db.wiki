@@ -1,6 +1,6 @@
 Welcome to the `fly-json-db` wiki!
 
-Sorry, We still in progress to update this Wiki.
+**Sorry, We still in progress to update this Wiki.**
 
 - [Getting Started](#getting-started)
 - [API](#api)
@@ -28,12 +28,17 @@ var nosql = new DB();
 
 
 ### API
+- [ODM](#odm) - This is an Object Document Mapper for json.
 - [loadArray(array, callback)](#loadarrayarray-callback) - Load an array into odm.
 - [loadFile(filePath, callback)](#) - Load json from file into odm.
 - [joinArray(array, name, callback)](#) - Load an array data for join into odm.
 - [joinFile(filePath, name, callback)](#) - Load json from file for join into odm.
 - [save(filePath, callback)](#) - Save odm result into file.
 - [drop(filePath, callback)](#) - Drop or delete file json.
+
+#### ODM
+This is an Object Document Mapper for json.  
+
 
 #### loadArray(array, callback)
 Load an array into odm.  
