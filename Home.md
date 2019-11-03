@@ -28,7 +28,7 @@ var nosql = new DB();
 
 
 ### API
-- [loadArray(array, callback)](#) - Load an array into odm.
+- [loadArray(array, callback)](#loadarrayarray-callback) - Load an array into odm.
 - [loadFile(filePath, callback)](#) - Load json from file into odm.
 - [joinArray(array, name, callback)](#) - Load an array data for join into odm.
 - [joinFile(filePath, name, callback)](#) - Load json from file for join into odm.
