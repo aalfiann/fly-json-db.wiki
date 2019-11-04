@@ -30,8 +30,8 @@ var nosql = new DB();
 ### API
 - [odm](#odm) - This is an Object Document Mapper for json.
 - [loadArray(array, callback)](#loadarrayarray-callback) - Load an array into odm.
-- [loadFile(filePath, callback)](#) - Load json from file into odm.
-- [joinArray(array, name, callback)](#) - Load an array data for join into odm.
+- [loadFile(filePath, callback)](#loadfilefilepath-callback) - Load json from file into odm.
+- [joinArray(array, name, callback)](#joinarrayarray-name-callback) - Load an array data for join into odm.
 - [joinFile(filePath, name, callback)](#) - Load json from file for join into odm.
 - [save(filePath, callback)](#) - Save odm result into file.
 - [drop(filePath, callback)](#) - Drop or delete file json.
@@ -64,3 +64,33 @@ nosql.loadArray(data1).then(data => {
 });
 ```
 
+#### loadFile(filePath, callback)
+Load json from file into odm.
+- **filePath** - this is the file path of file json.
+- **callback(error, data)** - If you are not using callback, then will return promise. [`optional`]
+
+Example:
+```javascript
+nosql.loadFile('path/to/file.nosql').then(data => {
+  console.log(nosql.odm.exec());
+});
+```
+
+#### joinArray(array, name, callback)
+Load an array data for join into odm.
+- **array** - this is the json array.
+- **name** - join identifier name.
+- **callback(error, data)** - If you are not using callback, then will return promise. [`optional`]
+
+Example:
+```javascript
+nosql.loadFile('path/to/file.nosql').then(result => {
+  nosql.joinArray(data1,'profile').then(data => {
+    console.log(nosql.odm.on('user_id','id').exec());
+  });
+});
+```
+**Note:**  
+- `profile` is the identifier join name.
+- `user_id` is the field name for join on.
+- `id` is the field name for join on from second table.
