@@ -32,8 +32,8 @@ var nosql = new DB();
 - [loadArray(array, callback)](#loadarrayarray-callback) - Load an array into odm.
 - [loadFile(filePath, callback)](#loadfilefilepath-callback) - Load json from file into odm.
 - [joinArray(array, name, callback)](#joinarrayarray-name-callback) - Load an array data for join into odm.
-- [joinFile(filePath, name, callback)](#) - Load json from file for join into odm.
-- [save(filePath, callback)](#) - Save odm result into file.
+- [joinFile(filePath, name, callback)](#joinfilefilepath-name-callback) - Load json from file for join into odm.
+- [save(filePath, callback)](#savefilepath-callback) - Save odm result into file.
 - [drop(filePath, callback)](#) - Drop or delete file json.
 
 #### odm
@@ -86,6 +86,7 @@ Example:
 ```javascript
 nosql.loadFile('path/to/file.nosql').then(result => {
   nosql.joinArray(data1,'profile').then(data => {
+    // example join on
     console.log(nosql.odm.on('user_id','id').exec());
   });
 });
@@ -94,3 +95,29 @@ nosql.loadFile('path/to/file.nosql').then(result => {
 - `profile` is the identifier join name.
 - `user_id` is the field name for join on.
 - `id` is the field name for join on from second table.
+
+#### joinFile(filePath, name, callback)
+Load json from file for join into odm.
+- **filePath** - this is the file path of file json.
+- **name** - join identifier name.
+- **callback(error, data)** - If you are not using callback, then will return promise. [`optional`]
+
+Example:
+```javascript
+nosql.loadArray(data1).then(result => {
+  nosql.joinFile('path/to/file.nosql','profile').then(data => {
+    // example join merge
+    console.log(nosql.odm.merge('user_id','id').exec());
+  });
+});
+```
+
+#### save(filePath, callback)
+Save odm result into file.
+- **filePath** - this is the file path for saving json into file.
+- **callback(error, data)** - If you are not using callback, then will return promise. [`optional`]
+
+Example:
+```javascript
+
+```
