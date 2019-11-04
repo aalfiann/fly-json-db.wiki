@@ -1,5 +1,3 @@
-**Sorry, We still in progress to update this Wiki.**
-
 Welcome to the `fly-json-db` wiki!
 
 ## Table of Contents
