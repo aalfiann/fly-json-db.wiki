@@ -2,6 +2,7 @@
 
 Welcome to the `fly-json-db` wiki!
 
+## Table of Contents
 - [Getting Started](#getting-started)
 - [API](#api)
 
@@ -25,7 +26,7 @@ var nosql = new DB();
     });
   });
 ```
-
+> [Back to top](#table-of-contents)
 
 ### API
 - [odm](#odm) - This is an Object Document Mapper for json.
@@ -49,6 +50,7 @@ nosql.loadArray(data1).then(data => {
   console.log(result);
 });
 ```
+> [Back to top](#table-of-contents)
 
 #### loadArray(array, callback)
 Load an array into odm.  
@@ -63,6 +65,7 @@ nosql.loadArray(data1).then(data => {
   console.log(error);
 });
 ```
+> [Back to top](#table-of-contents)
 
 #### loadFile(filePath, callback)
 Load json from file into odm.
@@ -75,6 +78,7 @@ nosql.loadFile('path/to/file.nosql').then(data => {
   console.log(nosql.odm.exec());
 });
 ```
+> [Back to top](#table-of-contents)
 
 #### joinArray(array, name, callback)
 Load an array data for join into odm.
@@ -95,6 +99,7 @@ nosql.loadFile('path/to/file.nosql').then(result => {
 - `profile` is the identifier join name.
 - `user_id` is the field name for join on.
 - `id` is the field name for join on from second table.
+> [Back to top](#table-of-contents)
 
 #### joinFile(filePath, name, callback)
 Load json from file for join into odm.
@@ -111,6 +116,7 @@ nosql.loadArray(data1).then(result => {
   });
 });
 ```
+> [Back to top](#table-of-contents)
 
 #### save(filePath, callback)
 Save odm result into file.
@@ -125,6 +131,7 @@ nosql.loadArray(data1).then(data => {
   });
 });
 ```
+> [Back to top](#table-of-contents)
 
 #### drop(filePath, callback)
 Drop or delete file json.
@@ -138,3 +145,4 @@ nosql.drop('path/to/file.nosql',function(err,data) {
   console.log(data);
 });
 ```
+> [Back to top](#table-of-contents)
