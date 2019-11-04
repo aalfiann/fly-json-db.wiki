@@ -34,7 +34,7 @@ var nosql = new DB();
 - [joinArray(array, name, callback)](#joinarrayarray-name-callback) - Load an array data for join into odm.
 - [joinFile(filePath, name, callback)](#joinfilefilepath-name-callback) - Load json from file for join into odm.
 - [save(filePath, callback)](#savefilepath-callback) - Save odm result into file.
-- [drop(filePath, callback)](#) - Drop or delete file json.
+- [drop(filePath, callback)](#dropfilepath-callback) - Drop or delete file json.
 
 #### odm
 This is an Object Document Mapper for json.  
@@ -119,5 +119,22 @@ Save odm result into file.
 
 Example:
 ```javascript
+nosql.loadArray(data1).then(data => {
+  nosql.save('path/to/file.nosql').then(data => {
+    console.log(data);
+  });
+});
+```
 
+#### drop(filePath, callback)
+Drop or delete file json.
+- **filePath** - this is the file path of file json.
+- **callback(error, data)** - Callback will show error or data status. [`optional`]
+
+Example:
+```javascript
+nosql.drop('path/to/file.nosql',function(err,data) {
+  if(err) return console.log(err);
+  console.log(data);
+});
 ```
