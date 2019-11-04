@@ -1,8 +1,12 @@
 Welcome to the `fly-json-db` wiki!
 
 ## Table of Contents
+- [About](#about)
 - [Getting Started](#getting-started)
 - [API](#api)
+
+### About
+There is a lot database based on json file. But all of them has fail to read large dataset higher than 2 million rows. So this fly-json-db having different mechanism to handle big dataset based on file with event stream. Don't worry about your dataset getting bigger. This is a solution to read your big file in NodeJS.
 
 ### Getting Started
 For the first time, you have no any data, so we going to insert a data first.
